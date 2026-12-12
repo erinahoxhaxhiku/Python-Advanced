@@ -95,7 +95,7 @@ elif operation=='Update Movie':
 
             success, result = api_request("PUT", f"/movies/{payload[id]}", payload=payload)
             if success:
-                st.success(result)
+             st.success(result)
             else:
                 st.warning("Something went wrong!")
 
