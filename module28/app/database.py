@@ -22,7 +22,3 @@ def init_db():
         print(e)
     finally:
         conn.close()
-
-if __name__=="__main__":
-    init_db()
-    print("Database initialized")
